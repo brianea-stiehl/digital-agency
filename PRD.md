@@ -1,6 +1,6 @@
 # Product Requirements Document: AI-Powered Meta Ads Agency
 
-**Version:** 1.1 (Codex-reviewed)  
+**Version:** 1.2 (Content playbook added)  
 **Date:** April 20, 2026  
 **Author:** Brian (via Ada)  
 **Status:** Draft — Ready for Client Presentation
@@ -240,6 +240,69 @@ flowchart LR
 4. **Referrals** — from first 5 clients (target: 2)
 
 ---
+## 9.1 Organic Content Playbook (The Reel Formula)
+
+Based on analysis of 6 high-performing reference reels, every piece of top content follows the same three-layer structure. This is the exact playbook for the agency Instagram account.
+
+### The 3-Layer Formula
+
+| Layer | What It Does | Example |
+|-------|-------------|---------|
+| **Curiosity Hook** (0-2 sec) | Stops the scroll before the viewer knows the punchline | "He had no idea 😭", "Nobody is talking about this…" |
+| **AI-as-Proof** (2-20 sec) | The tool working IS the content — show the output, not the process | AI-generated ad playing, agent building something live |
+| **Comment Trigger** (caption) | Drives comments → DM automation → lead capture | "Comment 'ads' and I'll send you the exact workflow" |
+
+### Reference Reel Analysis
+
+| Creator | Hook | Engagement | Core Tactic |
+|---------|------|------------|-------------|
+| `stj.taneja` | "He had no idea 😭" | 757 likes | Comment "guide" → DM automation → email capture |
+| `jonathonmj` | "Nobody is talking about how crazy AI is getting" | 723 likes, 59 comments | AI agent demo, curiosity + community pull |
+| `pharaoh_joyce07` | AI-generated marketing video | 3,263 likes | Premium AI visuals drive organic reach at scale |
+| `kxngjess` | "The best AI to use & not use, right now 💰" | High engagement | Authority positioning via tool breakdown |
+| `eddiecumberbatch` | Brand marketing content | 102 likes | Quality signal — "Class" comments = peer recognition |
+| `@alexlindai` | "Make ads faster with AI" | 2,963 followers / 5 posts | Tight niche, crystal CTA, zero fluff |
+
+### The Comment Trigger Funnel
+
+This is how organic views become booked calls — the core lead gen machine:
+
+```mermaid
+flowchart LR
+  A["Post Reel\n(AI ad example)"] --> B["Comment Trigger\n\"Comment 'ads'\""]
+  B --> C["ManyChat Auto-DM\nwithin 60 sec"]
+  C --> D["Lead receives\ncase study / audit offer"]
+  D --> E["Reply → Qualify\n→ Book call"]
+  E --> F["Close as\nStarter or Growth client"]
+```
+
+**Setup requirements:**
+- ManyChat account (free tier works to start, ~$15/month for Pro)
+- Connect to Instagram via Meta Business Suite
+- Keyword trigger: "ads", "guide", "workflow" (any word used in caption CTA)
+- Auto-DM sequence: intro → value asset (case study PDF or Loom walkthrough) → soft CTA to book call
+- Booking link: Calendly or Cal.com embedded in DM
+
+### Content Calendar (Week 1-4 Template)
+
+Post 3x/week. Rotate these 3 formats:
+
+| Format | Frequency | Example |
+|--------|-----------|---------|
+| **AI Ad Demo** | 1x/week | "I made this Meta ad in 47 minutes with AI — here's how" |
+| **Before/After** | 1x/week | Client ad creative: old vs. AI-generated version |
+| **Insight/Opinion** | 1x/week | "Why your Meta ads are failing (and it's not your budget)" |
+
+**Hook bank (use these verbatim or remix):**
+- "Nobody in your industry is doing this yet…"
+- "I made [deliverable] in [short time] using AI — here's the breakdown"
+- "Your competitors are already using this. Are you?"
+- "Stop paying $5,000 for ad creative. This took 40 minutes."
+- "Comment '[word]' and I'll send you the exact template"
+
+---
+
+
 
 ## 10. KPIs & Success Metrics
 
